@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>investigaciones</title>
+</head>
+<body>
+        <div class="row justify-content-center mb-5">
+            <div class="col-md-8">
+                <h2>tarea angular 1:
+Averiguar lo más posible de Typescript, cómo tipar variables y funciones, tipos de datos, buenas prácticas
+Que és angular CLI
+Comandos de angular CLI
+Qué son los stand alone components en angular
+Estructura de un proyecto angular
+</h2>
+                <h2 class="h3">1. Typescript, cómo tipar variables y funciones, tipos de datos, buenas prácticas:
+                </h2>
+                <p>TypeScript es un superconjunto de JavaScript que añade tipado estático, 
+                    lo que te permite detectar errores durante el desarrollo antes de que el código se ejecute.
+                    A continuación, encontrarás una guía completa y estructurada para dominar los fundamentos y las mejores prácticas de TypeScript.
+                    Tipos de Datos Básicos
+                    TypeScript incluye todos los tipos de JavaScript y añade opciones avanzadas.
+                    string: Textos.
+                    number: Números (enteros y decimales).
+                    boolean: Valores verdaderos o falsos (true/false).
+                    array: Colecciones de datos. Se definen como tipo[] o Array<tipo>.
+                    tuple: Arreglos con un número fijo de elementos y tipos conocidos en orden.
+                    enum: Permite definir un conjunto de constantes con nombre.
+                    any: Desactiva la verificación de tipos (evita usarlo).
+                    unknown: Alternativa segura a any. Fuerza a verificar el tipo antes de operar.
+                    void: Indica la ausencia de valor (común en funciones que no retornan nada).
+                    never: Representa valores que nunca ocurrirán (como una función que lanza un error).
+                    Cómo Tipar Variables
+                    La sintaxis básica utiliza los dos puntos (:) después del nombre de la variable.
+                </p>
+                <img src="imagenes/imanges 1.png" alt="Descripción de la imagen" class="img-fluid rounded mx-auto d-block my-3" style="max-width: 80%;">
+                <p>Cómo Tipar Funciones
+                    Debes tipar tanto los parámetros de entrada como el valor de retorno.
+                </p>
+                <img src="imagenes/imanges 2.png" alt="Descripción de la imagen" class="img-fluid rounded mx-auto d-block my-3" style="max-width: 80%;">
+            </div>
+        </div>
+
+
+        <div class="row justify-content-center mb-5">
+            <div class="col-md-8">
+                <h2 class="h3">2. Que és angular CLI:</h2>
+                <p>Angular CLI (Command Line Interface) es la herramienta de línea de comandos oficial desarrollada por el equipo de Angular para construir,
+                    desarrollar y mantener aplicaciones de forma rápida y automatizada.
+                    En lugar de crear archivos de texto manualmente o configurar herramientas complejas de compilación desde cero, Angular CLI lo hace por ti a través de comandos sencillos en tu terminal.</p>
+                <h2>¿Para qué sirve? (Funciones principales)</h2>
+                <p>Crear proyectos: Genera toda la estructura inicial de una aplicación Angular con las mejores prácticas listas para usar.
+                    Generar código: Crea componentes, servicios, módulos o directivas automáticamente mediante comandos, incluyendo sus archivos de pruebas.
+                    Servidor local: Levanta un servidor de desarrollo que recarga la aplicación en el navegador automáticamente cada vez que guardas un cambio. 
+                    Compilar y optimizar: Prepara tu aplicación para producción, minimizando el tamaño del código y optimizando el rendimiento.
+                    Automatizar pruebas: Ejecuta las pruebas unitarias y de integración del proyecto con un solo comando.
+                    Comandos más utilizados 
+                    Para usar Angular CLI, primero debes tener instalado Node.js. Una vez instalado, ejecutas los comandos utilizando la palabra clave ng:
+                    npm install -g @angular/cli: Instala Angular CLI de forma global en tu computadora.
+                    ng new nombre-del-proyecto: Crea una carpeta nueva con todo el proyecto estructurado.
+                    ng serve: Inicia el servidor de desarrollo local (por defecto en http://localhost:4200).
+                    ng generate component mi-componente (o resumido: ng g c mi-componente): Crea un nuevo componente con sus archivos HTML, CSS, TypeScript y de pruebas.
+                    ng generate service mi-servicio (o resumido: ng g s mi-servicio): Crea un servicio para manejar lógica de negocio o peticiones HTTP.
+                    ng build: Compila la aplicación y genera los archivos finales listos para subirse a un servidor web. 
+                </p>
+                    
+            </div>
+        </div>
+
+        <div class="row justify-content-center mb-5">
+            <div class="col-md-8">
+                <h2 class="h3">3. Comandos de angular CLI:</h2>
+                <p>1. Creación y Ejecución
+                    ng new <nombre>: Crea un proyecto desde cero con la estructura oficial.
+                    ng serve: Levanta el servidor local en http://localhost:4200 con recarga automática.
+                    ng serve --open (o -o): Levanta el servidor y abre el navegador automáticamente.
+                    ng serve --port <número>: Cambia el puerto por defecto (útil para correr varios proyectos a la vez). 
+                </p>
+                <p>
+                    2. Generación de Código (ng generate o ng g)
+                    Este comando crea los archivos necesarios y los vincula automáticamente en tu proyecto. 
+                    ng g component <nombre> (o ng g c): Genera un componente (HTML, CSS/SCSS, TS y archivo de pruebas).
+                    ng g service <nombre> (o ng g s): Genera un servicio para lógica de negocio o consumo de APIs.
+                    ng g module <nombre> (o ng g m): Genera un módulo funcional para organizar el código.
+                    ng g interface <nombre> (o ng g i): Genera una interfaz TypeScript para tipar datos.
+                    ng g pipe <nombre> (o ng g p): Genera un filtro para transformar visualmente datos en el HTML.
+                    ng directive <nombre> (o ng g d): Genera una directiva para manipular el comportamiento del DOM.
+                    ng g guard <nombre> (o ng g g): Genera un guardián de rutas para proteger accesos (autenticación).
+                </p>
+                <p>3. Pruebas y Calidad de Código
+                    ng test: Ejecuta las pruebas unitarias utilizando Karma o el nuevo entorno de pruebas configurado en tu versión.
+                    ng test --watch=false: Ejecuta las pruebas una sola vez y no se queda escuchando cambios.
+                    ng lint: Revisa que tu código cumpla con las reglas estéticas y buenas prácticas de TypeScript.
+                </p>
+                <p>4. Compilación y Despliegue
+                    ng build: Compila la aplicación para producción. Optimiza, minifica el código y guarda el resultado listo para subir a un servidor en la carpeta dist/
+                </p>
+                <p>5. Mantenimiento y Ayuda
+                    ng update: Analiza tu proyecto y te dice qué paquetes de Angular necesitan actualizarse.
+                    ng update @angular/core @angular/cli: Actualiza el framework y el CLI automáticamente a la última versión estable.
+                    ng version (o ng v): Muestra la versión actual de Angular CLI, Node.js y el sistema operativo.
+                    ng help: Muestra la lista completa de comandos disponibles y sus descripciones.
+                </p>
+                
+            </div>
+        </div>
+
+        <div class="row justify-content-center mb-5">
+            <div class="col-md-8">
+                <h2 class="h3">4. Qué son los stand alone components en angular:</h2>
+                <p>Los Standalone Components (componentes independientes) son componentes de Angular que no necesitan estar declarados en un NgModule para funcionar. 
+                    Tradicionalmente, en Angular todo componente debía pertenecer obligatoriamente a un módulo (@NgModule) que le proveía sus herramientas y dependencias. Con los componentes Standalone, cada uno gestiona de forma autónoma e interna sus propias dependencias a través de su propio decorador.
+                    Son el estándar absoluto del framework, y todas las aplicaciones nuevas se generan por defecto bajo esta arquitectura modular simplificada. 
+                </p>
+                <p>¿Cómo se ve un Standalone Component?
+                    En su código TypeScript, el decorador @Component incluye la propiedad standalone: true (omitida en versiones recientes porque ya viene implícita) y un arreglo de imports donde declaras exactamente qué necesita usar ese componente en particular.
+                </p>
+                <img src="imagenes/imanges 3.png" alt="Descripción de la imagen" class="img-fluid rounded mx-auto d-block my-3" style="max-width: 80%;">
+            </div>
+        </div>
+        <div class="row justify-content-center mb-5">
+            <div class="col-md-8">
+                <h2 class="h3">5. Estructura de un proyecto angular:</h2>
+                <p>Una aplicación moderna de Angular (basada en Standalone Components) elimina los módulos tradicionales y organiza el código de forma más limpia.
+                    A continuación, verás la estructura de archivos que genera el comando ng new, explicada pieza por pieza.
+                </p>
+                <img src="imagenes/imanges 4.png" alt="Descripción de la imagen" class="img-fluid rounded mx-auto d-block my-3" style="max-width: 80%;">
+                <p>Explicación de los archivos clave
+                    src/main.ts: Es el interruptor de encendido. Toma la configuración de app.config.ts e inicia el componente raíz (AppComponent) para pintar la aplicación en la pantalla.
+                    src/index.html: La única página HTML real que se carga en el navegador. Dentro del <body> verás una etiqueta personalizada como <app-root></app-root>, que es reemplazada dinámicamente por Angular.
+                    src/app/app.config.ts: Al no existir módulos clásicos, este archivo es el cerebro administrativo. Aquí se configuran los interceptores, el cliente HTTP y el sistema de rutas.
+                    angular.json: Contiene la configuración de cómo el CLI compila tu proyecto. Aquí registras librerías externas de CSS (como Bootstrap o Tailwind), scripts globales y rutas de carpetas de assets.
+                </p>
+            </div>
+        </div>
+        <hr>
+        <h2>Tarea Angular 2
+Hacer el login
+Que son las vistas protegidas
+Que son los guards en angular
+Que es interpolar
+que es ngIf y ngFor
+</h2>
+        <div class="row justify-content-center mb-5">
+            <div class="col-md-8">
+                <h2 class="h3">2. Que son las vistas protegidas:</h2>
+                <p>Son páginas web que requieren autenticación previa para mostrarse.
+                    Control de acceso: Evitan que usuarios anónimos vean información privada.
+                    Redirección automática: Envían al usuario al login si no está autenticado.
+                    Seguridad en cliente: Protegen la interfaz, pero no reemplazan la seguridad del servidor.
+                </p>
+                
+            </div>
+        </div>
+        <div class="row justify-content-center mb-5">
+            <div class="col-md-8">
+                <h2 class="h3">3. Qué son los Guards en Angular:</h2>
+                <p>Son scripts que autorizan o deniegan el acceso a una ruta. Actúan como policías de tráfico en tu aplicación. [1]
+                    CanActivate: Controla si un usuario puede entrar a una ruta.
+                    CanMatch: Decide si una ruta coincide según ciertas condiciones.
+                    CanDeactivate: Verifica si el usuario puede salir de una ruta actual.
+                    Protección activa: Redirigen al login si el usuario no tiene permisos.
+                </p>
+                </div>
+        
+            </div>
+        <div class="row justify-content-center mb-5">
+            <div class="col-md-8">
+                <h2 class="h3">4. Qué es interpolar:</h2>
+                <p>Es mostrar datos del componente TypeScript directamente en el HTML. Se utiliza la sintaxis de doble llave {{ }}. [1]
+                    Sintaxis básica: {{ miVariable }}
+                    Dinamismo puro: Actualiza el HTML automáticamente si el dato cambia.
+                    Operaciones simples: Permite concatenar texto o hacer cálculos matemáticos básicos.
+                </p>
+            </div>
+        </div>
+        <div class="row justify-content-center mb-5">
+            <div class="col-md-8">
+                <h2 class="h3">5. Qué son ngIf y ngFor:</h2>
+                <p>Son directivas estructurales que modifican el diseño del HTML según los datos.
+                    ngIf
+                    Condicional: Muestra u oculta elementos en el HTML.
+                    Evaluación lógica: Funciona mediante valores verdaderos o falsos.
+                    Remoción real: Elimina el elemento del DOM si es falso.
+                    ngFor
+                    Bucles: Duplica un elemento HTML por cada elemento de una lista.
+                    Iteración: Recorre arreglos de datos fácilmente.
+                    Generación dinámica: Ideal para crear tablas, listas y tarjetas automáticamente.
+                </p>
+                </div>
+        </div>
+                <hr>
+        <div class="row justify-content-center mb-5">
+            <div class="col-md-8">
+                <h2 class="h3">2. Segundo Proyecto</h2>
+                <p>Descripción o resultados obtenidos en esta otra investigación científica o académica.</p>
+                <img src="tu-imagen2.jpg" alt="Descripción de la imagen" class="img-fluid rounded mx-auto d-block my-3" style="max-width: 80%;">
+            </div>
+        </div>
+        <div class="row justify-content-center mb-5">
+            <div class="col-md-8">
+                <h2 class="h3">2. Segundo Proyecto</h2>
+                <p>Descripción o resultados obtenidos en esta otra investigación científica o académica.</p>
+                <img src="tu-imagen2.jpg" alt="Descripción de la imagen" class="img-fluid rounded mx-auto d-block my-3" style="max-width: 80%;">
+            </div>
+        </div>
+    </div>
+    
+</body>
+</html>
